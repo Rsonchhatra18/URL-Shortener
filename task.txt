@@ -1,0 +1,11 @@
+Generate a url shortner service which takes valid url and returns a shortned url redirecting the user to the original url.
+
+also keep a track of the total click/visits on the shortened url.
+
+Routes:
+
+post/URL -Generates a new short url and returns the shorten url in the format example.com/random-id
+
+post/:id - Redirects to the original url and increments the click count for that url
+
+post/url/analytics/:id - Returns the total click count for the given shortened url id
